@@ -1,0 +1,124 @@
+areas:
+  seo:
+    scores:
+      acme:
+        score: 60
+        rationale: acme seo
+        change: Titles fixed
+      bench:
+        score: 80
+        rationale: bench seo
+    rows:
+    - label: Pages
+      acme: 60 pages
+      bench: 36 pages
+  local:
+    scores:
+      acme:
+        score: 20
+        rationale: acme local
+        measured: carried
+        reason: nothing changed.
+      bench:
+        score: 70
+        rationale: bench local
+    rows:
+    - label: Pages
+      acme: 60 pages
+      bench: 36 pages
+  social:
+    scores:
+      acme:
+        score: 40
+        rationale: acme social
+      bench:
+        score: 60
+        rationale: bench social
+    rows:
+    - label: Pages
+      acme: 60 pages
+      bench: 36 pages
+  perf:
+    scores:
+      acme:
+        score: 90
+        rationale: acme perf
+      bench:
+        score: 80
+        rationale: bench perf
+    rows:
+    - label: Pages
+      acme: 60 pages
+      bench: 36 pages
+  sec:
+    scores:
+      acme:
+        score: 95
+        rationale: acme sec
+      bench:
+        score: 60
+        rationale: bench sec
+    rows:
+    - label: Email anti-spoofing (SPF, DMARC, MX)
+      acme: A
+      bench: F
+      was: Email anti-spoofing
+    compare_previous: true
+  comp:
+    scores:
+      acme:
+        score: 50
+        rationale: acme comp
+      bench:
+        score: 70
+        rationale: bench comp
+    rows:
+    - label: Privacy policy
+      acme:
+        status: gap
+        note: none
+      bench:
+        status: ok
+        note: present
+    checklist: true
+date: '2026-02-01'
+label: re-audit
+profile: medspa-fl
+report:
+  acme:
+    actions:
+      groups:
+      - items:
+        - effort: 1h
+          id: 1
+          owner: Web
+          text: Fix email
+          status: done
+          status_note: records live
+        title: Now
+    gaps:
+    - g1
+    strengths:
+    - s1
+    verdict: Acme verdict
+  bench:
+    gaps:
+    - bg1
+    strengths:
+    - b1
+    verdict: Bench verdict
+schema: 1
+sites:
+  acme:
+    city: Springfield, FL
+    clinician: A. Person, APRN
+    domain: acme.example
+    name: Acme Aesthetics
+    short: Acme
+  bench:
+    city: Shelbyville, FL
+    domain: bench.example
+    name: Bench Spa
+    short: Bench
+subject: acme
+previous: ../2026-01-01

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Audit data never lives here: it goes to $WPA_AUDITS_DIR (default ~/Documents/web-presence-audits).
+audits/
+*.pdf
+.superpowers/
+
+# The sample audit is the exception: its PDFs are committed so the README can link them.
+!examples/**/*.pdf
+examples/**/*.html

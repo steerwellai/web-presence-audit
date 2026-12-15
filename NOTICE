@@ -1,0 +1,12 @@
+web-presence-audit
+
+Required Notice: Copyright (c) 2026 STEERWELL AI LLC (https://www.steerwellai.com)
+
+Licensor Line of Business: Steerwell AI web-presence audits and audit reports (https://www.steerwellai.com)
+
+Licensed under the PolyForm Shield License 1.0.0. See LICENSE, or
+https://polyformproject.org/licenses/shield/1.0.0
+
+The reports embed two fonts under the SIL Open Font License 1.1, whose texts are in
+src/wpa/render/static/fonts/: Inter (https://rsms.me/inter/) and Source Serif 4
+(https://github.com/adobe-fonts/source-serif).

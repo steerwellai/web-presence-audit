@@ -1,0 +1,116 @@
+schema: 1
+profile: medspa-fl
+date: '2026-01-01'
+label: first audit
+subject: acme
+sites:
+  acme:
+    name: Acme Aesthetics
+    short: Acme
+    domain: acme.example
+    city: Springfield, FL
+    clinician: A. Person, APRN
+  bench:
+    name: Bench Spa
+    short: Bench
+    domain: bench.example
+    city: Shelbyville, FL
+areas:
+  seo:
+    scores:
+      acme:
+        score: 40
+        rationale: acme seo
+      bench:
+        score: 80
+        rationale: bench seo
+    rows:
+    - label: Pages
+      acme: 40 pages
+      bench: 36 pages
+  local:
+    scores:
+      acme:
+        score: 20
+        rationale: acme local
+      bench:
+        score: 70
+        rationale: bench local
+    rows:
+    - label: Pages
+      acme: 40 pages
+      bench: 36 pages
+  social:
+    scores:
+      acme:
+        score: 40
+        rationale: acme social
+      bench:
+        score: 60
+        rationale: bench social
+    rows:
+    - label: Pages
+      acme: 40 pages
+      bench: 36 pages
+  perf:
+    scores:
+      acme:
+        score: 90
+        rationale: acme perf
+      bench:
+        score: 80
+        rationale: bench perf
+    rows:
+    - label: Pages
+      acme: 40 pages
+      bench: 36 pages
+  sec:
+    scores:
+      acme:
+        score: 50
+        rationale: acme sec
+      bench:
+        score: 60
+        rationale: bench sec
+    rows:
+    - label: Email anti-spoofing
+      acme: F
+      bench: F
+  comp:
+    scores:
+      acme:
+        score: 50
+        rationale: acme comp
+      bench:
+        score: 70
+        rationale: bench comp
+    rows:
+    - label: Privacy policy
+      acme:
+        status: gap
+        note: none
+      bench:
+        status: ok
+        note: present
+    checklist: true
+report:
+  acme:
+    verdict: Acme verdict
+    strengths:
+    - s1
+    gaps:
+    - g1
+    actions:
+      groups:
+      - title: Now
+        items:
+        - id: 1
+          text: Fix email
+          owner: Web
+          effort: 1h
+  bench:
+    verdict: Bench verdict
+    strengths:
+    - b1
+    gaps:
+    - bg1

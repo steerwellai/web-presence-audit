@@ -1,0 +1,46 @@
+/* Report stylesheet. The fonts are vendored and embedded rather than loaded from a font service,
+   so a PDF renders the same with or without a network. */
+@font-face { font-family: 'Inter'; font-weight: 100 900; src: url('fonts/inter-latin-var.woff2') format('woff2'); }
+@font-face { font-family: 'Source Serif 4'; font-weight: 600; src: url('fonts/source-serif-4-latin-600.woff2') format('woff2'); }
+@page { size: Letter; margin: 0.6in 0.65in 0.7in; }
+:root { --ink:#1b1b1a; --ink2:#52514e; --muted:#7a7974; --rule:#e3e1dc; --soft:#f5f4f0;
+        --blue:#2a78d6; --orange:#eb6834; --good:#0a7d0a; --warn:#a86b00; --bad:#c23434; }
+* { box-sizing: border-box; }
+html, body { background:#fff; }
+body { font-family: 'Inter', 'DejaVu Sans', sans-serif; color: var(--ink); font-size: 9.6pt; line-height: 1.45; margin:0; }
+h1, h2, h3 { font-family: 'Source Serif 4', 'DejaVu Serif', serif; font-weight: 600; letter-spacing: -0.01em; }
+h1 { font-size: 26pt; line-height: 1.1; margin: 0 0 4pt; }
+h2 { font-size: 15pt; margin: 20pt 0 6pt; padding-top: 6pt; border-top: 1.5px solid var(--ink); break-after: avoid; }
+h3 { font-size: 11pt; margin: 12pt 0 4pt; break-after: avoid; }
+p { margin: 0 0 6pt; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: 7.5pt; color: var(--muted); font-weight: 600; }
+.meta { color: var(--ink2); font-size: 9pt; }
+.cover { display: grid; grid-template-columns: 1fr 170px; gap: 18pt; align-items: center; margin: 4pt 0 6pt; }
+.ring text { font-family: 'Source Serif 4', 'DejaVu Serif', serif; }
+.verdict { font-size: 10pt; line-height: 1.5; border-left: 3px solid var(--blue); padding: 2pt 0 2pt 10pt; margin: 6pt 0 12pt; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14pt; }
+.card { background: var(--soft); border-radius: 6px; padding: 9pt 11pt; }
+.card h3 { margin-top: 0; }
+.card ul { margin: 0; padding-left: 13pt; }
+.card li { margin-bottom: 2pt; font-size: 9pt; }
+table { width: 100%; border-collapse: collapse; margin: 4pt 0 8pt; font-size: 8.8pt; }
+th { text-align: left; font-weight: 600; color: var(--ink2); border-bottom: 1.5px solid var(--ink); padding: 4pt 5pt; vertical-align: bottom; }
+td { border-bottom: 1px solid var(--rule); padding: 4pt 5pt; vertical-align: top; }
+tr { break-inside: avoid; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.legend { display:flex; gap: 14pt; font-size: 8.5pt; color: var(--ink2); margin: 2pt 0 6pt; }
+.sw { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:4pt; vertical-align:-1px; }
+.bars { display:grid; grid-template-columns: 150px 1fr; row-gap: 5pt; column-gap: 10pt; align-items:center; }
+.bars .lab { font-size: 8.8pt; }
+.bars .lab small { color: var(--muted); display:block; font-size:7.5pt; }
+.track { position: relative; }
+.bar { height: 9px; border-radius: 0 4px 4px 0; margin: 2px 0; display:flex; align-items:center; }
+.bar span { position: relative; left: calc(100% + 5px); font-size: 8pt; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.axis { display:flex; justify-content:space-between; font-size:7pt; color:var(--muted); border-top:1px solid var(--rule); margin-top:3pt; padding-top:2pt; }
+.pill { display:inline-block; font-size:7.5pt; font-weight:600; padding: 1pt 6pt; border-radius: 10px; white-space:nowrap; }
+.ok { background:#e3f3e3; color: var(--good); } .gap { background:#fbe4e4; color: var(--bad); } .unc { background:#fcf0d9; color: var(--warn); }
+.pri { font-weight:700; color: var(--blue); white-space:nowrap; }
+.note { font-size: 8.3pt; color: var(--ink2); }
+.pb { break-before: page; }
+.keep { break-inside: avoid; }
+footer { font-size: 7.5pt; color: var(--muted); margin-top: 16pt; border-top: 1px solid var(--rule); padding-top: 5pt; }

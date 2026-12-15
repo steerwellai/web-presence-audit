@@ -1,0 +1,68 @@
+# Profile: single-location medical spa / aesthetic injector practice in Florida.
+# A profile holds everything vertical- or jurisdiction-specific; the code and the rubric's anchors
+# (rubric.md) are shared.
+name: medspa-fl
+description: Medical spa or injector practice (APRN, PA, MD) in Florida, one location, local clientele.
+
+# Weights sum to 100. Keys are fixed: the skill's reviewers and the collectors refer to them.
+categories:
+  - {key: seo,    label: "On-site SEO &amp; content",       weight: 25}
+  - {key: local,  label: "Local search &amp; reputation",   weight: 25}
+  - {key: social, label: "Social media",                    weight: 10}
+  - {key: perf,   label: "Site speed &amp; accessibility",  weight: 10}
+  - {key: sec,    label: "DNS, email &amp; web security",   weight: 15}
+  - {key: comp,   label: "Regulatory compliance",           weight: 15}
+
+bands:
+  - {min: 85, label: Strong}
+  - {min: 70, label: Competitive}
+  - {min: 55, label: Developing}
+  - {min: 0,  label: Needs work}
+
+# Compliance rows every audit under this profile covers, in this order. Reviewers may add rows;
+# they should not drop these. `cite` is what the reviewer checks against a current source.
+checklist:
+  - {label: "Licence type in advertising (FS 456.072)", cite: "Fla. Stat. 456.072(1)(t)"}
+  - {label: "Supervising physician", cite: "Fla. Stat. 464.0123, 458.348"}
+  - {label: "Credential and superlative claims", cite: "Fla. Stat. 456.072(1)(a); FDUTPA 501.204"}
+  - {label: "FDA product claims", cite: "FDCA; FDA warning letters on fat-dissolving injections and PDRN/exosomes"}
+  - {label: "Brand names / &reg;", cite: "Lanham Act; FDUTPA"}
+  - {label: "GLP-1 weight loss", cite: "FDA compounding policy (2025 shortage resolutions); Fla. Stat. 501.0575"}
+  - {label: "Reviews (FTC 16 CFR 465)", cite: "16 CFR 465; 16 CFR 255"}
+  - {label: "Before/after photos", cite: "16 CFR 255 typicality; patient authorisation"}
+  - {label: "Good-faith-estimate notice (45 CFR 149.610)", cite: "45 CFR 149.610"}
+  - {label: "Privacy policy", cite: "FTC Act 5; FDBR"}
+  - {label: "Trackers / cookie consent", cite: "FTC Health Breach Notification Rule; GoodRx/BetterHelp orders"}
+  - {label: "HIPAA posture", cite: "45 CFR 164.520 (if a covered entity)"}
+  - {label: "Texting consent (TCPA, FL FTSA)", cite: "47 USC 227; Fla. Stat. 501.059"}
+  - {label: "Accessibility (ADA)", cite: "ADA Title III; WCAG 2.1 AA"}
+  - {label: "Terms, cancellation, age 18+", cite: "Fla. Stat. 456.062 (discount statements); consumer terms"}
+
+# Local-search facts the local/social reviewer must establish for each site.
+local_checks:
+  - Google Business Profile claimed? rating and review count
+  - Site links to the Google listing (place URL, not an address search)
+  - Name/address/phone identical on Google, Apple, Bing, Yelp, Yahoo, MapQuest, the booking platform
+  - Map pack position for "<main treatment> <city>" and "<nurse injector> <city>" (note the search location)
+  - Manufacturer provider locators (Allē, Galderma ASPIRE, Evolus)
+  - Press, chamber, podcast and directory links
+
+# Wording rules the SEO and compliance reviewers apply to copy recommendations.
+copy_rules:
+  - Brand names (Botox, Dysport, Sculptra, Kybella...) only for products the practice stocks, with ® on first use; category word otherwise ("neuromodulator", "tox").
+  - No drug claims for unapproved products ("repair", "dissolve fat") and no "non-invasive" for injections.
+  - No prices or unit counts unless the practice publishes them deliberately; no outcome guarantees; no "best".
+  - Results imagery carries an individual-results-vary and consent line.
+
+method: |
+  <p>All work was done from public information only. Four reviews ran in parallel, one per area group, each looking at both businesses the same way.</p>
+  <ul>
+  <li><b>On-site SEO:</b> every URL in both sitemaps fetched once; titles, headings, word counts, links and structured data parsed. Speed scores are local Lighthouse lab runs (mobile median of three, plus desktop), subject and benchmark measured in the same session so they are comparable to each other; they are not Google's field data.</li>
+  <li><b>Local search &amp; social:</b> Google Search and Maps, Instagram, Facebook, TikTok, Yelp, review aggregators, Google Ads Transparency Center and Meta Ad Library. Searches ran from a browser outside the business's city, so rankings are approximate even with the city in every query. Booking platforms often block automated reading; their ratings come from search snippets.</li>
+  <li><b>DNS &amp; security:</b> passive only &mdash; public DNS, domain registration records, certificate-transparency logs, a handful of normal TLS handshakes and page loads. No scanning or probing of any kind.</li>
+  <li><b>Compliance:</b> both sites read page by page against Florida statutes (chs. 456, 458, 464, 501), FDA, FTC (16 CFR 255 and 465), HHS/CMS (45 CFR 149.610) and ADA guidance, each rule checked against a current source.</li>
+  </ul>
+  <p><b>Scores</b> are an analyst's judgment against a fixed rubric: each area is scored 0&ndash;100 relative to what a well-run single-provider medspa could reasonably achieve, then weighted (SEO and local reputation 25% each, security and compliance 15% each, social and speed 10% each). They are meant for comparison and tracking over time, not as an absolute standard.</p>
+  <p class="note"><b>Not legal advice.</b> The compliance section is a risk screen. A Florida health-care attorney should confirm anything marked high-risk before acting on it. Items marked &ldquo;Unclear&rdquo; depend on facts only the practice has (supervision agreements, product sources, insurance billing).</p>
+
+footer: "Public information only. Scores are comparative judgments against a stated rubric. Not legal advice."

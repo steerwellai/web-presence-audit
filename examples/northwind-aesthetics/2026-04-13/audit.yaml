@@ -1,0 +1,439 @@
+schema: 1
+profile: medspa-fl
+date: '2026-04-13'
+label: re-audit
+subject: northwind
+sites:
+  northwind:
+    name: Northwind Aesthetics
+    short: Northwind
+    domain: northwind.example
+    url: https://www.northwind.example/
+    city: Marlow Bay, FL
+    clinician: Jane Doe, APRN
+  brightwater:
+    name: Brightwater Medspa
+    short: Brightwater
+    domain: brightwater.example
+    url: https://www.brightwater.example/
+    city: Marlow Bay, FL
+    clinician: ''
+areas:
+  seo:
+    scores:
+      northwind:
+        score: 73
+        change: Eight new treatment pages and a new home title
+        rationale: 'Eleven treatment pages at a median 780 words, each with patient questions as headings, and linked
+          structured data naming the clinician on every page. Short of the 75 anchor on volume alone: four articles
+          against the benchmark''s 38.'
+      brightwater:
+        score: 78
+        rationale: Deep pages for nearly every treatment and a steady blog. Held back by structured data that never
+          names a clinician and by titles that repeat across the service pages.
+        measured: carried
+        reason: the benchmark was not re-audited.
+    rows:
+    - label: Pages in the sitemap
+      northwind: '21'
+      brightwater: '64'
+    - label: Treatment pages
+      northwind: 11, median 780 words, each with an FAQ
+      brightwater: 22, median 910 words
+    - label: Home page title
+      northwind: '&ldquo;Nurse Injector in Marlow Bay, FL | Northwind Aesthetics&rdquo;'
+      brightwater: '&ldquo;Injectables &amp; Skin Care in Marlow Bay | Brightwater Medspa&rdquo;'
+    - label: Structured data
+      northwind: MedicalBusiness, Person (APRN), Service and BreadcrumbList, linked on every page
+      brightwater: LocalBusiness and FAQPage on most pages; no clinician
+    - label: Articles
+      northwind: 4, each with a reviewed-by date
+      brightwater: 38, about two a month
+    - label: Search Console
+      northwind: Verified; sitemap submitted 20 March 2026
+      brightwater: Not visible from outside
+    notes:
+      northwind:
+      - <p>The pages are in place; what is left is time and volume. One article a fortnight, each answering a question
+        patients actually ask, closes most of the remaining gap by the autumn.</p>
+      brightwater: []
+    compare_previous: true
+  local:
+    scores:
+      northwind:
+        score: 42
+        rationale: The Google profile is claimed and well rated, but 14 reviews against a local leader's 186 keeps
+          Northwind out of the map results. Three versions of the address are in circulation.
+        measured: carried
+        reason: reviews and listings were not worked on.
+      brightwater:
+        score: 74
+        rationale: 'A complete profile with 186 reviews and owner replies, position 2 in the map results for the
+          main treatment. Just short of the top anchor: few links from local press.'
+        measured: carried
+        reason: the benchmark was not re-audited.
+    rows:
+    - label: Google Business Profile
+      northwind: Claimed; 4.9 from 14 reviews; newest from November 2025
+      brightwater: Claimed; 4.8 from 186 reviews; the owner replies to most
+    - label: Site links to the Google listing
+      northwind: No (it links to an address search)
+      brightwater: Yes (place link in the footer)
+    - label: Name, address and phone
+      northwind: '3 versions: the suite number is missing on two directories'
+      brightwater: The same on all 7 checked
+    - label: Map results, &ldquo;lip filler Marlow Bay&rdquo;
+      northwind: Not in the top 20
+      brightwater: Position 2
+    - label: Organic results, same search
+      northwind: Page 3
+      brightwater: Page 1, position 4
+    - label: Press and directory links
+      northwind: Chamber of commerce listing only
+      brightwater: Two local news features, the chamber, one manufacturer's provider locator
+    notes:
+      northwind:
+      - '<p>Counts are as of 2 March 2026. Searches ran from outside Marlow Bay, so positions are approximate. The
+        three businesses in the map results have 186, 97 and 61 reviews: that is the bar.</p>'
+      brightwater: []
+  social:
+    scores:
+      northwind:
+        score: 55
+        rationale: One active, well-kept Instagram account posting three times a week. The bio sends people to the
+          booking tool rather than the site, and the other platforms are dormant.
+        measured: carried
+        reason: nothing changed.
+      brightwater:
+        score: 70
+        rationale: Active on two platforms with a highlight per treatment and bios that link to the site. Engagement
+          is modest for the follower count.
+        measured: carried
+        reason: the benchmark was not re-audited.
+    rows:
+    - label: Instagram
+      northwind: 1,240 followers; 3 posts a week; the bio links to the booking tool
+      brightwater: 8,900 followers; daily stories; the bio links to the site
+    - label: Facebook
+      northwind: A page exists; last post August 2025
+      brightwater: 2,100 followers; weekly posts
+    - label: TikTok
+      northwind: None
+      brightwater: 640 followers; occasional posts
+    - label: Highlights per treatment
+      northwind: 2 (lips, skin)
+      brightwater: 9, one per treatment
+    notes:
+      northwind: []
+      brightwater: []
+  perf:
+    scores:
+      northwind:
+        score: 88
+        change: Contrast failures fixed
+        rationale: 'Still light after twelve new pages: mobile performance 95 and a 460 KB home page. Accessibility
+          is now 96.'
+      brightwater:
+        score: 71
+        rationale: Mobile performance 67 on a 2.8 MB home page with four third-party scripts in the way. Accessibility
+          and best practices are in the 80s.
+        measured: carried
+        reason: the benchmark was not re-audited.
+    rows:
+    - label: Lighthouse mobile performance (median of 3)
+      northwind: '95'
+      brightwater: '67'
+    - label: Accessibility
+      northwind: '96'
+      brightwater: '86'
+    - label: Largest Contentful Paint
+      northwind: 1.5 s
+      brightwater: 3.9 s
+    - label: Home page weight
+      northwind: 460 KB
+      brightwater: 2,800 KB
+    - label: Third-party scripts that block rendering
+      northwind: None
+      brightwater: A chat widget, two tag managers, a review carousel
+    notes:
+      northwind: []
+      brightwater: []
+  sec:
+    scores:
+      northwind:
+        score: 91
+        change: Email can no longer be forged; HSTS and DNSSEC on
+        rationale: SPF and DMARC at reject, HSTS with preload on both hosts, DNSSEC and CAA live. The content security
+          policy is still report-only, which is what keeps this short of 95.
+      brightwater:
+        score: 64
+        rationale: Mixed. Email is partly protected and some headers are set, but TLS 1.0 and 1.1 are still accepted
+          and DMARC only monitors.
+        measured: carried
+        reason: the benchmark was not re-audited.
+    columns:
+    - Check
+    rows:
+    - label: Registrar and transfer lock
+      northwind: Locked &mdash; A
+      brightwater: Locked &mdash; A
+    - label: Email anti-spoofing (SPF, DMARC, MX)
+      northwind: SPF <code>-all</code>, DMARC at reject, aligned &mdash; A
+      brightwater: SPF passes, DMARC set to monitor only &mdash; C
+    - label: TLS versions
+      northwind: 1.2 and 1.3 only &mdash; A
+      brightwater: 1.0 and 1.1 still accepted &mdash; C
+    - label: HSTS (both hosts, preload)
+      northwind: 1 year, includeSubDomains, preload, on both &mdash; A
+      brightwater: On www only, 6 months &mdash; C
+      was: HSTS
+    - label: DNSSEC and CAA
+      northwind: Signed, DS at the registry; CAA set &mdash; A
+      brightwater: Neither &mdash; D
+    - label: Security headers
+      northwind: Content security policy in report-only, frame protection, Permissions-Policy &mdash; B
+      brightwater: Frame protection only &mdash; C
+    - label: IPv6
+      northwind: Apex and www &mdash; A
+      brightwater: None &mdash; C
+    notes:
+      northwind:
+      - '<p>One step remains: watch the policy''s reports for two weeks, then switch it from report-only to enforcing.</p>'
+      brightwater: []
+    compare_previous: true
+  comp:
+    scores:
+      northwind:
+        score: 74
+        change: Privacy policy, terms and notices published
+        rationale: 'Every required document is now published and the booking form asks for texting consent. Two
+          items hold it in the 70s: the gallery still has no results-vary line, and the supervision question is
+          unanswered.'
+      brightwater:
+        score: 66
+        rationale: The documents are in place. Held down by an advertising pixel on the booking pages with no consent,
+          an unnamed award, and no good-faith-estimate notice.
+        measured: carried
+        reason: the benchmark was not re-audited.
+    checklist: true
+    columns:
+    - Rule
+    rows:
+    - label: Licence type in advertising (FS 456.072)
+      northwind:
+        status: ok
+        note: '&ldquo;APRN&rdquo; follows the name on every page'
+      brightwater:
+        status: ok
+        note: Licence types listed on the team page
+    - label: Supervising physician
+      northwind:
+        status: unc
+        note: No supervising or collaborating physician named; depends on the practice's protocol agreement
+      brightwater:
+        status: ok
+        note: Medical director named on the about page
+    - label: Credential and superlative claims
+      northwind:
+        status: ok
+        note: No superlatives found
+      brightwater:
+        status: gap
+        note: '&ldquo;Award-winning&rdquo; on the home page; no award is named'
+    - label: FDA product claims
+      northwind:
+        status: ok
+        note: Treatment copy stays within approved uses
+      brightwater:
+        status: ok
+        note: No unapproved-use claims found
+    - label: Brand names / &reg;
+      northwind:
+        status: ok
+        note: '&reg; on first use on every page'
+      brightwater:
+        status: ok
+        note: '&reg; on first use throughout'
+    - label: GLP-1 weight loss
+      northwind:
+        status: ok
+        note: Not offered
+      brightwater:
+        status: unc
+        note: Compounded GLP-1 advertised; the source pharmacy is not stated
+    - label: Reviews (FTC 16 CFR 465)
+      northwind:
+        status: ok
+        note: Reviews are embedded from the Google listing, unedited
+      brightwater:
+        status: ok
+        note: No incentive offered for reviews
+    - label: Before/after photos
+      northwind:
+        status: gap
+        note: Gallery has no results-vary or consent line
+      brightwater:
+        status: ok
+        note: Results-vary line under each gallery
+    - label: Good-faith-estimate notice (45 CFR 149.610)
+      northwind:
+        status: ok
+        note: Notice in the footer and on the booking page
+      brightwater:
+        status: gap
+        note: No notice published
+    - label: Privacy policy
+      northwind:
+        status: ok
+        note: Published 9 March 2026; matches the one analytics script in use
+      brightwater:
+        status: ok
+        note: Present; last updated 2025
+    - label: Trackers / cookie consent
+      northwind:
+        status: ok
+        note: No advertising trackers; one privacy-friendly analytics script
+      brightwater:
+        status: gap
+        note: An advertising pixel loads on the booking pages with no consent banner
+    - label: HIPAA posture
+      northwind:
+        status: unc
+        note: No insurance is billed, so probably not a covered entity; confirm
+      brightwater:
+        status: ok
+        note: Notice of privacy practices linked in the footer
+    - label: Texting consent (TCPA, FL FTSA)
+      northwind:
+        status: ok
+        note: Consent wording and an unticked box on the booking form
+      brightwater:
+        status: ok
+        note: Separate, unticked consent box
+    - label: Accessibility (ADA)
+      northwind:
+        status: ok
+        note: Lighthouse accessibility 96
+      brightwater:
+        status: ok
+        note: Lighthouse accessibility 86; missing alt text on gallery images
+    - label: Terms, cancellation, age 18+
+      northwind:
+        status: ok
+        note: Terms, a 24-hour cancellation policy and an 18+ statement
+      brightwater:
+        status: ok
+        note: Terms and a 24-hour cancellation policy
+    notes:
+      northwind:
+      - <p>The supervision row stays &ldquo;Unclear&rdquo; until the practice confirms its protocol agreement. It
+        caps this score in the 80s whatever else is fixed.</p>
+      brightwater: []
+    compare_previous: true
+report:
+  northwind:
+    verdict: '<b>Sample report: both businesses are invented.</b> Northwind moved from 51 to 68 in six weeks by
+      fixing what was in its own hands: content, email security and the missing documents. It now trails Brightwater
+      (72) by four points, and the whole of that gap is reviews and local visibility, which were not worked on.'
+    strengths:
+    - 'Security went from 46 to 91: email from the domain can no longer be forged.'
+    - Eleven full treatment pages where there were three.
+    - Every required document is now published.
+    - 'Still the faster site: mobile performance 95 against 67.'
+    gaps:
+    - 14 Google reviews against 186, unchanged since March.
+    - Three versions of the address still in circulation.
+    - The gallery has no results-vary or consent line.
+    - Four articles against the benchmark's 38.
+    actions:
+      title: Action plan
+      columns:
+      - Owner
+      - Effort
+      groups:
+      - title: This week
+        items:
+        - id: 1
+          text: Publish SPF <code>-all</code>, a DMARC record at reject, and confirm the mail provider signs with
+            DKIM.
+          owner: Web
+          effort: 1 hour
+          status: done
+          status_note: records live 6 March
+        - id: 2
+          text: Rewrite the home page title and description to name the service and Marlow Bay.
+          owner: Web
+          effort: 30 minutes
+          status: done
+        - id: 3
+          text: Add a privacy policy, terms with a cancellation policy, and the good-faith-estimate notice.
+          owner: Owner + attorney
+          effort: Half a day
+          status: done
+          status_note: published 9 March
+        - id: 4
+          text: Add texting consent wording and an unticked box to the booking form.
+          owner: Web
+          effort: 1 hour
+          status: done
+      - title: This month
+        items:
+        - id: 5
+          text: One full page per treatment offered, with patient questions as headings and the clinician named.
+          owner: Owner + web
+          effort: 2 days
+          status: done
+          status_note: 11 pages live
+        - id: 6
+          text: Turn on HSTS, DNSSEC and CAA; add a content security policy in report-only mode.
+          owner: Web
+          effort: 2 hours
+          status: part
+          status_note: policy still report-only
+        - id: 7
+          text: Correct the address on the two directories that drop the suite number.
+          owner: Owner
+          effort: 1 hour
+          status: open
+        - id: 8
+          text: Add a results-vary and consent line under the gallery; add &reg; to brand names on first use.
+          owner: Web
+          effort: 1 hour
+          status: part
+          status_note: '&reg; done; gallery line missing'
+      - title: This quarter
+        items:
+        - id: 9
+          text: Ask every patient for a Google review at checkout; aim for 60.
+          owner: Owner
+          effort: Ongoing
+          status: open
+          status_note: 14 reviews, unchanged
+        - id: 10
+          text: Point the Instagram bio at the site and add a highlight per treatment.
+          owner: Owner
+          effort: 2 hours
+          status: open
+    closing:
+    - '<p>Six of the ten actions are done and two are part-done. The next six weeks belong to items 7 and 9: reviews
+      are the only thing between Northwind and the benchmark.</p>'
+    gaps_title: Biggest remaining gaps
+  brightwater:
+    verdict: '<b>Sample report: both businesses are invented.</b> Brightwater is the established practice in Marlow
+      Bay: deep content, 186 reviews and a place in the map results. Its weak points are a heavy site, old TLS versions
+      and an advertising pixel that loads without consent.'
+    strengths:
+    - A full page for nearly every treatment, and a blog that has run for three years.
+    - 186 Google reviews with owner replies; position 2 in the map results.
+    - A highlight per treatment on Instagram; bios link to the site.
+    - Privacy policy, terms and cancellation policy all published.
+    gaps:
+    - A 2.8 MB home page with four third-party scripts in front of it.
+    - TLS 1.0 and 1.1 still accepted; DMARC only monitors.
+    - An advertising pixel on booking pages with no consent banner.
+    - '&ldquo;Award-winning&rdquo; with no award named.'
+method_notes:
+- <b>Sample data.</b> Northwind Aesthetics and Brightwater Medspa are invented for this example. No real business
+  was audited, and any resemblance to one is coincidental.
+- The benchmark was measured on 2 March 2026 and not re-audited; its figures are carried forward.
+previous: ../2026-03-02

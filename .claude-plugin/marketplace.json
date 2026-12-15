@@ -1,0 +1,14 @@
+{
+  "name": "web-presence-audit",
+  "description": "Web-presence audits against a benchmark competitor, by Steerwell AI.",
+  "owner": {
+    "name": "Steerwell AI"
+  },
+  "plugins": [
+    {
+      "name": "web-presence-audit",
+      "source": "./",
+      "description": "Audit a local business's web presence against one competitor, score it against a written rubric and render a PDF report."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "web-presence-audit",
+  "version": "0.2.0",
+  "description": "Audit a local business's web presence against one competitor: SEO, local search and reviews, social, speed, DNS/email/web security and compliance, scored against a written rubric and rendered to a PDF report. Re-audit later to show what changed.",
+  "author": {
+    "name": "Steerwell AI",
+    "url": "https://www.steerwellai.com"
+  },
+  "homepage": "https://github.com/steerwellai/web-presence-audit",
+  "repository": "https://github.com/steerwellai/web-presence-audit",
+  "license": "PolyForm-Shield-1.0.0",
+  "keywords": ["seo", "audit", "local-seo", "lighthouse", "pdf-report"]
+}

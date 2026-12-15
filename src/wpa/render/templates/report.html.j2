@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>{{ name }} &ndash; Web Presence Audit</title>
+<style>{{ css }}</style>
+</head><body>
+<div class="eyebrow">Web presence audit &middot; {{ eyebrow_date }}</div>
+<div class="cover"><div>
+<h1>{{ name }}</h1>
+<div class="meta">{{ site.domain }} &middot; {{ site.city }}{% if site.clinician %} &middot; {{ site.clinician }}{% endif %}</div>
+<div class="meta">{{ other_role }} {{ other.name }} ({{ other.domain }}, {{ other.city }})</div>
+</div>{{ ring }}</div>
+<div class="verdict">{{ verdict }}</div>
+{{ changes }}
+<div class="cols">
+<div class="card"><h3>Strengths</h3>{{ strengths }}</div>
+<div class="card"><h3>{{ gaps_title }}</h3>{{ gaps }}</div>
+</div>
+<div class="keep"><h2>Scores by area</h2>
+{{ bars }}</div>
+<h2 class="pb">Scorecard</h2>
+{{ scorecard }}
+{{ sections }}
+{{ actions }}
+{{ closing }}
+<h2>How this was measured</h2>
+{{ method }}
+{{ method_notes }}
+<footer>{{ name }} web presence audit &middot; {{ full_date }} &middot; {{ footer }}</footer>
+</body></html>
